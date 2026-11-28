@@ -1,0 +1,31 @@
+console.log(Math.round(4.5))//5
+console.log(Math.ceil(4.2))//5
+console.log(Math.floor(3.9))//3
+console.log(Math.trunc(3.92))//3
+console.log(Math.max(10,0,40))//40
+console.log(Math.min(1,2,4))//1
+console.log(Math.pow(3,2))//9
+console.log(Math.sqrt(25))//5
+console.log(Math.cbrt(64))//4
+console.log(Math.abs(-34))//34
+console.log(Math.sign(10))//1
+console.log(Math.sign(-10))//-1
+ //randow value between 1 t10
+console.log(Math.random()*10)
+//e= 2.718281828459045.
+console.log(Math.exp(2))
+console.log(Math.expm1(2))
+console.log(Math.log(2))
+console.log(Math.log10(100))
+console.log(Math.log2(10))
+console.log(Math.log1p(1))
+console.log(Math.PI);
+console.log(Math.E);
+console.log(Math.SQRT2);
+//trigonmarty
+console.log(Math.sin(60))
+console.log(Math.cos(60))
+console.log(Math.tan(60))
+console.log(Math.asin(0))
+console.log(Math.acos(0))
+console.log(Math.atan(60))

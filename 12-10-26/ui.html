@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record</title>
+    <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Record</h1>
+        <div class="form">
+            <div class="field">
+                <label>Name: </label>
+                <input type="text" id="name">
+            </div>
+            <div class="field">
+                <label>Id: </label>
+                <input type="text" id="id">
+            </div>
+            <div class="field">
+                <label>Course: </label>
+                <input type="text" id="course">
+            </div>
+            <div class="buttons">
+                <button onclick="create()">Create</button>
+                <button onclick="view()">View</button>
+                <button onclick="update_the_details()">Update</button>
+                <button onclick="deleteall()">Delete</button>
+            </div>
+        </div>
+        <div id="message"></div>
+        <div id="output"></div>
+    </div>
+
+    <script type="text/javascript" src="ui.js"></script>
+</body>
+</html>

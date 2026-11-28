@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 button {
+    background: #1e40af;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+h1 button:hover {
+    background: #1d4ed8;
+}
+
+#employee {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.job-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.job-title {
+    font-size: 23px;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 18px;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.employer-name {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.employer-website a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.job-location,
+.job-type,
+.job-remote,
+.job-posted {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.job-salary {
+    color: #15803d;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.job-description {
+    line-height: 1.7;
+    color: #475569;
+}
+
+.job-benefits {
+    color: #475569;
+}
+
+.apply-btn {
+    display: inline-block;
+    width: fit-content;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.apply-btn:hover {
+    background: #1e40af;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .job-card {
+        padding: 18px;
+    }
+}
