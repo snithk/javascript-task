@@ -1,0 +1,16 @@
+Date,Content,GitHub Link
+1-10-26,"if.css — Styles the conditional-statements page, including cards, inputs, buttons, and result messages.",https://github.com/snithk/javascript-task/blob/main/1-10-26/conditional%20statements/if.css
+1-10-26,"if.html — Conditional-statements practice page with exercises for number checks, divisibility, triangles, electricity bills, age categories, and discounts.",https://github.com/snithk/javascript-task/blob/main/1-10-26/conditional%20statements/if.html
+1-10-26,"if.js — JavaScript implementations of the conditional-statement exercises shown in if.html.",https://github.com/snithk/javascript-task/blob/main/1-10-26/conditional%20statements/if.js
+1-10-26,"jumping_statement.css — Styles the jumping-statements practice page.",https://github.com/snithk/javascript-task/blob/main/1-10-26/jummping%20statements/jumping_statement.css
+1-10-26,"jumping_statement.html — Practice interface for break and continue exercises, including range and digit tasks.",https://github.com/snithk/javascript-task/blob/main/1-10-26/jummping%20statements/jumping_statement.html
+1-10-26,"jumping_statement.js — JavaScript exercises using break and continue to find values in ranges, inspect digits, and skip numbers.",https://github.com/snithk/javascript-task/blob/main/1-10-26/jummping%20statements/jumping_statement.js
+1-10-26,"different of loops and continue background process.pdf — PDF file; its name indicates material about loops and continue/background processes. PDF text was not extracted.",https://github.com/snithk/javascript-task/blob/main/1-10-26/different%20of%20loops%20and%20continue%20background%20process.pdf
+1-10-26,"loop.css — Styles the loops practice page and task cards.",https://github.com/snithk/javascript-task/blob/main/1-10-26/loops/loop.css
+1-10-26,"loop.html — Practice page for digit sums, natural-number sums, digit averages, prime checks, and leap years.",https://github.com/snithk/javascript-task/blob/main/1-10-26/loops/loop.html
+1-10-26,"loops.js — JavaScript solutions for the loop exercises, including prime checks and leap-year ranges.",https://github.com/snithk/javascript-task/blob/main/1-10-26/loops/loops.js
+1-10-26,"nestedloops.js — Nested-loop exercises for prime sums, perfect-number averages, palindromes, factor counts, and maximum factors.",https://github.com/snithk/javascript-task/blob/main/1-10-26/nestedloops/nestedloops.js
+1-10-26,"nestloop.css — Styles the nested-loops practice page and task cards.",https://github.com/snithk/javascript-task/blob/main/1-10-26/nestedloops/nestloop.css
+1-10-26,"nestloop.html — Interface for five nested-loop number exercises.",https://github.com/snithk/javascript-task/blob/main/1-10-26/nestedloops/nestloop.html
+1-10-26,"index.html — Pattern-printing page with buttons to display 14 numeric and star patterns.",https://github.com/snithk/javascript-task/blob/main/1-10-26/patterns/index.html
+1-10-26,"patterns.js — JavaScript functions that generate 14 numeric and star patterns using nested loops.",https://github.com/snithk/javascript-task/blob/main/1-10-26/patterns/patterns.js
